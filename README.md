@@ -6,3 +6,4 @@ CTF 문제 풀이 기록입니다.
 |------|------|------|------|
 | Crypto | Base64 | Dreamhack | 2026-12-17 |
 | Crypto | Rot128 | Dreamhack | 2026-12-17 |
+| Crypto | likeb64 | Dreamhack | 2026-12-17 |
